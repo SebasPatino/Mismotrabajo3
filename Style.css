@@ -1,0 +1,39 @@
+body {
+    color: #ff0000;
+    background-color: aquamarine;
+}
+div span {
+    color: blueviolet;
+    background-color: darkgoldenrod;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div > p {
+    color: darkgrey;
+    background-color: coral;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
+h1 + p {
+    color: chartreuse;
+    background-color: black;
+    font-size: 10px;
+    font-style: oblique;
+}
+h1 ~ p {
+    color: gold;
+    background-color: moccasin;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+li > a {
+    color: darkred;
+    font-style: italic;
+    background-color: lightpink;
+}
+li + li {
+    color: blanchedalmond;
+    font-size: 40px;
+    background-color: olive;
+}
